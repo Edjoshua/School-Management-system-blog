@@ -38,7 +38,7 @@ const HeroSection = () => {
           <Button variant="secondary" className="bg-white/90 text-foreground hover:bg-white">
             Read More
           </Button>
-          <Button variant="outline" className="border-white/50 text-white hover:bg-white/10">
+          <Button variant="outline" className="border-white/50 text-foreground bg-white hover:bg-white/90">
             Subscribe
           </Button>
         </div>
