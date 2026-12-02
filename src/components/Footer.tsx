@@ -1,8 +1,8 @@
 const Footer = () => {
   return (
     <footer className="border-t border-border py-8 mt-12">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="flex flex-wrap items-center justify-center gap-8 text-sm text-muted-foreground">
+      <div className="mx-auto max-w-7xl px-2 sm:px-0">
+        <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-4 text-center text-sm text-muted-foreground sm:gap-x-8">
           <a href="/contact" className="hover:text-primary transition-colors">
             Contact Us
           </a>

@@ -1,5 +1,3 @@
-import Sidebar from "@/components/Sidebar";
-import Header from "@/components/Header";
 import HeroSection from "@/components/HeroSection";
 import ArticleCard from "@/components/ArticleCard";
 import TestimonialCard from "@/components/TestimonialCard";
@@ -75,53 +73,48 @@ const Index = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-background">
-      <Sidebar />
-      <Header />
+    <>
+      <HeroSection />
 
-      <main className="ml-64 pt-16">
-        <div className="p-6 max-w-7xl mx-auto">
-          <HeroSection />
-
-          <section className="mt-12">
+          <section className="mt-10 sm:mt-12">
             <div className="mb-6">
-              <h2 className="text-3xl font-bold mb-2">Latest Articles</h2>
+              <h2 className="mb-2 text-2xl font-bold sm:text-3xl">Latest Articles</h2>
               <p className="text-muted-foreground">
                 Explore the most recent insights and updates.
               </p>
             </div>
 
-            <div className="grid md:grid-cols-2 gap-6">
+            <div className="grid gap-4 lg:grid-cols-2 sm:gap-6">
               {articles.map((article, index) => (
                 <ArticleCard key={index} {...article} />
               ))}
             </div>
           </section>
 
-          <section className="mt-16">
+          <section className="mt-12 sm:mt-16">
             <div className="text-center mb-8">
-              <h2 className="text-3xl font-bold mb-2">What Our Students Say</h2>
+              <h2 className="mb-2 text-2xl font-bold sm:text-3xl">What Our Students Say</h2>
               <p className="text-muted-foreground">
                 Testimonials from our school community.
               </p>
             </div>
 
-            <div className="grid md:grid-cols-3 gap-6">
+            <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3 sm:gap-6">
               {testimonials.map((testimonial, index) => (
                 <TestimonialCard key={index} {...testimonial} />
               ))}
             </div>
           </section>
 
-          <section className="mt-16">
+          <section className="mt-12 sm:mt-16">
             <div className="text-center mb-8">
-              <h2 className="text-3xl font-bold mb-2">Recent Posts</h2>
+              <h2 className="mb-2 text-2xl font-bold sm:text-3xl">Recent Posts</h2>
               <p className="text-muted-foreground">
                 Check out what our students are sharing.
               </p>
             </div>
 
-            <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+            <div className="mx-auto grid max-w-4xl gap-4 lg:grid-cols-2 sm:gap-6">
               {recentPosts.map((post, index) => (
                 <RecentPost key={index} {...post} />
               ))}
@@ -129,9 +122,7 @@ const Index = () => {
           </section>
 
           <Footer />
-        </div>
-      </main>
-    </div>
+    </>
   );
 };
 

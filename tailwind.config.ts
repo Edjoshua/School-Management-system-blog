@@ -59,6 +59,9 @@ export default {
         },
         hero: {
           overlay: "hsl(var(--hero-overlay))",
+          cta: {
+            foreground: "hsl(var(--hero-cta-foreground))",
+          },
         },
         tag: {
           bg: "hsl(var(--tag-bg))",

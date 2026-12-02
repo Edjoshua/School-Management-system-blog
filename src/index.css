@@ -48,6 +48,7 @@ All colors MUST be HSL.
     --sidebar-ring: 174 38% 45%;
 
     --hero-overlay: 174 35% 50%;
+    --hero-cta-foreground: 0 0% 0%;
     --tag-bg: 174 25% 88%;
     --tag-text: 174 38% 35%;
   }
@@ -90,6 +91,7 @@ All colors MUST be HSL.
     --sidebar-ring: 174 38% 50%;
 
     --hero-overlay: 174 30% 35%;
+    --hero-cta-foreground: 0 0% 0%;
     --tag-bg: 174 20% 25%;
     --tag-text: 174 30% 80%;
   }

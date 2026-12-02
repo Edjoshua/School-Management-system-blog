@@ -16,11 +16,11 @@ interface ArticleCardProps {
 const ArticleCard = ({ title, excerpt, image, author, tags }: ArticleCardProps) => {
   return (
     <Card className="overflow-hidden hover:shadow-lg transition-shadow cursor-pointer">
-      <div className="flex gap-4 p-4">
+      <div className="flex gap-3 p-3 sm:gap-4 sm:p-4">
         <img
           src={image}
           alt={title}
-          className="w-24 h-24 object-cover rounded-lg flex-shrink-0"
+          className="h-20 w-20 flex-shrink-0 rounded-lg object-cover sm:h-24 sm:w-24"
         />
         <div className="flex-1 min-w-0">
           <h3 className="font-semibold text-lg mb-2 line-clamp-2">{title}</h3>
